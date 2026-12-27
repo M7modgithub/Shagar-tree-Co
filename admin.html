@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Nursery Admin — Shagar Tree Co.</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <div class="a-boot" id="a-boot"><span class="a-spinner" aria-hidden="true"></span><span>Loading admin…</span></div>
+
+  <div class="a-auth" id="a-auth" hidden>
+    <div class="a-auth__card">
+      <a class="a-brand" href="/">
+        <span class="a-brand__mark" aria-hidden="true">S</span>
+        <span class="a-brand__copy"><strong>Shagar Tree Co.</strong><small>Nursery admin</small></span>
+      </a>
+      <div id="a-auth-body"></div>
+    </div>
+    <p class="a-auth__foot"><a href="/">← Back to the storefront</a></p>
+  </div>
+
+  <div class="a-app" id="a-app" hidden>
+    <aside class="a-side">
+      <a class="a-brand a-brand--light" href="/admin">
+        <span class="a-brand__mark" aria-hidden="true">S</span>
+        <span class="a-brand__copy"><strong>Shagar Tree Co.</strong><small>Nursery admin</small></span>
+      </a>
+      <nav class="a-nav" aria-label="Admin sections">
+        <button type="button" class="a-nav__item" data-nav="overview"><span class="a-nav__dot"></span>Overview</button>
+        <button type="button" class="a-nav__item" data-nav="trees"><span class="a-nav__dot"></span>Trees</button>
+        <button type="button" class="a-nav__item" data-nav="settings"><span class="a-nav__dot"></span>Store settings</button>
+        <button type="button" class="a-nav__item" data-nav="orders"><span class="a-nav__dot"></span>Orders <span class="a-nav__count" data-count="orders"></span></button>
+        <button type="button" class="a-nav__item" data-nav="subs"><span class="a-nav__dot"></span>Subscribers <span class="a-nav__count" data-count="subs"></span></button>
+        <button type="button" class="a-nav__item" data-nav="customers"><span class="a-nav__dot"></span>Customers <span class="a-nav__count" data-count="customers"></span></button>
+        <button type="button" class="a-nav__item" data-nav="backup"><span class="a-nav__dot"></span>Backup &amp; data</button>
+      </nav>
+      <div class="a-side__foot">
+        <a class="a-side__link" href="/" target="_blank" rel="noopener">View storefront ↗</a>
+        <button type="button" class="a-side__link" data-logout>Log out</button>
+      </div>
+    </aside>
+    <main class="a-main">
+      <header class="a-top">
+        <div class="a-top__copy">
+          <h1 id="a-view-title">Overview</h1>
+          <p id="a-view-sub"></p>
+        </div>
+        <div class="a-top__actions" id="a-top-actions"></div>
+      </header>
+      <section class="a-view" id="a-view"></section>
+    </main>
+  </div>
+
+  <div class="a-modal" id="a-modal" hidden>
+    <div class="a-modal__backdrop" data-modal-close></div>
+    <div class="a-modal__panel" role="dialog" aria-modal="true" aria-labelledby="a-modal-title">
+      <header class="a-modal__head">
+        <h2 id="a-modal-title"></h2>
+        <button type="button" class="a-modal__close" data-modal-close aria-label="Close editor">×</button>
+      </header>
+      <div class="a-modal__body" id="a-modal-body"></div>
+      <footer class="a-modal__foot" id="a-modal-foot" hidden></footer>
+    </div>
+  </div>
+
+  <div class="a-toast" id="a-toast" role="status" aria-live="polite"></div>
+  <script src="js/admin.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "28d7907c",
+  "version": "1.0.0",
+  "description": "Shagar Tree Co. — a tree nursery storefront with a plant matchmaker, field guide, demo cart/checkout, and a built-in admin dashboard for managing trees, prices and settings.",
+  "main": "server.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run.js",
+    "shots": "node tests/visual.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "sharp": "^0.35.6"
+  }
+}
